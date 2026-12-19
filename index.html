@@ -34,14 +34,14 @@
   <div class="wrap">
     <h1>BPI <span>Presensi</span></h1>
     <p>Kebijakan Privasi &middot; PT Balarama Prajakarsaka Indonesia</p>
-    <p>Berlaku sejak 9 Desember 2026</p>
+    <p>Berlaku sejak 19 Desember 2026</p>
   </div>
 </header>
 
 <main>
   <section>
     <h2>1. Tentang kebijakan ini</h2>
-    <p>BPI Presensi (paket Android <code>com.bpi.presensi</code>) adalah aplikasi absensi internal milik
+    <p>BPI Presensi (Android dan iPhone, <code>com.bpi.presensi</code>) adalah aplikasi absensi internal milik
       PT Balarama Prajakarsaka Indonesia ("Perusahaan", "kami"). Aplikasi ini hanya untuk karyawan Perusahaan
       yang datanya sudah terdaftar di sistem HR. Kebijakan ini menjelaskan data apa yang dikumpulkan aplikasi,
       untuk apa data itu dipakai, bagaimana data disimpan dan dilindungi, serta hak Anda atas data tersebut.</p>
@@ -56,8 +56,10 @@
       <tr><td>Identitas karyawan</td>
           <td>NIP, nama, departemen, jabatan, dan lokasi kerja. Data ini berasal dari sistem HR Perusahaan,
             bukan diisi di aplikasi.</td></tr>
-      <tr><td>Nomor WhatsApp</td>
-          <td>Diambil dari data karyawan di sistem HR, hanya untuk mengirim kode OTP saat login.</td></tr>
+      <tr><td>Data login</td>
+          <td>Nomor WhatsApp dari data karyawan di sistem HR (bila login dengan kode OTP WhatsApp), akun Telegram
+            yang Anda hubungkan (bila login dengan kode OTP Telegram), atau password yang diberikan HR
+            (bila login dengan password). Login dengan password tidak memerlukan aplikasi lain.</td></tr>
       <tr><td>Foto wajah dan pola wajah</td>
           <td>Foto saat pendaftaran wajah (beberapa foto: hadap lurus dan menoleh) dan foto setiap kali absen.
             Dari foto pendaftaran, server membuat pola wajah (deretan angka) untuk mencocokkan wajah saat absen.</td></tr>
@@ -88,7 +90,7 @@
   <section>
     <h2>4. Untuk apa data dipakai</h2>
     <ul>
-      <li>Memverifikasi identitas Anda saat login (OTP WhatsApp).</li>
+      <li>Memverifikasi identitas Anda saat login (password dari HR, atau kode OTP lewat WhatsApp/Telegram).</li>
       <li>Mencatat kehadiran: memastikan yang absen adalah Anda (pencocokan wajah dan deteksi wajah hidup)
         dan absen dilakukan di lokasi kerja.</li>
       <li>Mencegah penyalahgunaan, misalnya absen menggunakan HP orang lain, foto, atau lokasi palsu.</li>
@@ -115,7 +117,8 @@
     <p>Data hanya dapat diakses oleh bagian HR dan petugas IT Perusahaan yang berwenang. Kami tidak menjual
       atau menyewakan data Anda. Data dikirim ke pihak lain hanya dalam hal berikut:</p>
     <ul>
-      <li><strong>WhatsApp</strong>: kode OTP dikirim sebagai pesan WhatsApp ke nomor Anda.</li>
+      <li><strong>WhatsApp / Telegram</strong>: bila Anda memilih login dengan kode OTP, kode dikirim sebagai pesan
+        ke nomor WhatsApp atau akun Telegram Anda. Data wajah dan lokasi tidak pernah dikirim ke layanan ini.</li>
       <li><strong>Kewajiban hukum</strong>: bila diminta oleh instansi berwenang sesuai peraturan perundang-undangan.</li>
     </ul>
   </section>
@@ -125,11 +128,22 @@
     <ul>
       <li>Koneksi aplikasi ke server memakai HTTPS.</li>
       <li>Kode OTP disimpan dalam bentuk hash, berlaku singkat, dan dibatasi jumlah percobaannya.</li>
+      <li>Password disimpan dalam bentuk hash; akun terkunci sementara setelah beberapa kali salah.</li>
       <li>Akun terikat pada satu HP yang disetujui HR; login dari HP lain memerlukan persetujuan HR.</li>
       <li>Akses data di sistem HR dibatasi sesuai hak akses pengguna.</li>
     </ul>
-    <p>Data disimpan selama Anda berstatus karyawan dan setelahnya selama diperlukan untuk administrasi
-      kepegawaian atau diwajibkan peraturan, kemudian dihapus atau dianonimkan.</p>
+    <h3>Lama penyimpanan data wajah</h3>
+    <ul>
+      <li><strong>Pola wajah dan foto pendaftaran wajah</strong> disimpan selama Anda berstatus karyawan dan dipakai
+        hanya untuk mencocokkan wajah saat absen. Data tersebut dihapus bila HR mereset pendaftaran wajah Anda,
+        bila pengajuan wajah ditolak, atas permintaan Anda, dan paling lambat <strong>90 hari</strong> setelah Anda
+        berhenti bekerja.</li>
+      <li><strong>Foto yang diambil setiap kali absen</strong> disimpan paling lama <strong>5 tahun</strong> sejak
+        tanggal absen untuk penelusuran ulang kehadiran dan penggajian, lalu dihapus.</li>
+      <li>Data wajah tidak dibagikan kepada pihak mana pun di luar Perusahaan dan tidak dipakai untuk tujuan lain.</li>
+    </ul>
+    <p>Data lain (identitas, catatan jam dan lokasi absen) disimpan selama Anda berstatus karyawan dan setelahnya
+      selama diperlukan untuk administrasi kepegawaian atau diwajibkan peraturan, kemudian dihapus atau dianonimkan.</p>
   </section>
 
   <section>
